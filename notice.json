@@ -1,5 +1,5 @@
 {
-"patta": { "ok": true, "ta": "பட்டா சேவையில் தற்போது சிக்கல் உள்ளது. சரி செய்து வருகிறோம்.", "en": "The Patta service has a problem right now. We are fixing it." },
+"patta": { "ok": false, "ta": "பட்டா சேவையில் தற்போது சிக்கல் உள்ளது. சரி செய்து வருகிறோம்.", "en": "The Patta service has a problem right now. We are fixing it." },
 "ec": { "ok": true, "ta": "வில்லங்கச் சான்று சேவையில் தற்போது சிக்கல் உள்ளது. சரி செய்து வருகிறோம்.", "en": "The EC service has a problem right now. We are fixing it." },
 "fmb": { "ok": true, "ta": "FMB வரைபட சேவையில் தற்போது சிக்கல் உள்ளது. சரி செய்து வருகிறோம்.", "en": "The FMB sketch service has a problem right now. We are fixing it." }
 }
